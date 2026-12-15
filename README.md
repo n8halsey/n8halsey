@@ -7,5 +7,6 @@ I'm a data and analytics engineer who also engineers AI agents. I co-founded [Mo
 ## Projects
 
 - [geoappend-us-canada](https://github.com/n8halsey/geoappend-us-canada): Appends US and Canadian geography to any file of latitude and longitude records, by point in polygon.
+- [practice-agents](https://github.com/n8halsey/practice-agents): A sample of the code behind two interactive case studies on n8halsey.ai, a language coach and a chess coach.
 
 Case studies are at [n8halsey.ai](https://n8halsey.ai). To talk, write to nate@n8halsey.ai or find me on [LinkedIn](https://www.linkedin.com/in/n8halsey).
